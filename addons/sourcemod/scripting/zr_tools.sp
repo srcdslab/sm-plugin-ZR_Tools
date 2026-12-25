@@ -4,7 +4,7 @@
 #include <sourcemod>
 #include <zombiereloaded>
 
-#define PLUGIN_VERSION	"1.6.5"
+#define PLUGIN_VERSION	"1.6.6"
 
 KeyValues kv;
 ConVar hPlayerClasses;
